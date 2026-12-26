@@ -1,0 +1,15 @@
+backend/.env
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node.js and build output
+node_modules/
+dist/
